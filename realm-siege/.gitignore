@@ -1,0 +1,86 @@
+# ==============================
+# Dependências
+# ==============================
+node_modules/
+.pnpm-store/
+
+# ==============================
+# Build e distribuição
+# ==============================
+dist/
+dist-ssr/
+build/
+out/
+
+# ==============================
+# Variáveis de ambiente
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==============================
+# Cache
+# ==============================
+.cache/
+.vite/
+.temp/
+.tmp/
+temp/
+tmp/
+*.tsbuildinfo
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# Testes
+# ==============================
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ==============================
+# IDEs e editores
+# ==============================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.swp
+*.swo
+.history/
+
+# ==============================
+# Sistemas operacionais
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Backups e versões anteriores
+# ==============================
+*.zip
+*.rar
+*.7z
+*.bak
+*.backup
+realm-siege-v*-backup/
+realm-siege-v[0-9]/
+
+# ==============================
+# Arquivos temporários
+# ==============================
+*.tmp
+*.pid
